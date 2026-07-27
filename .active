@@ -1,0 +1,10 @@
+/* Target the active button inside your nav bar */
+.nav button.active,
+button.active {
+  font-weight: bold !important;
+  color: #ffffff !important;
+  background-color: rgba(255, 255, 255, 0.2) !important;
+  border-bottom: 3px solid #6366f1 !important;
+  border-radius: 4px;
+  padding: 6px 12px;
+}
